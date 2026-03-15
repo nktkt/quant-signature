@@ -1,0 +1,22 @@
+[package]
+name = "signature-core"
+description = "High-performance path signature computation for quantitative finance"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ndarray = { workspace = true }
+ndarray-rand = { workspace = true }
+rayon = { workspace = true }
+num-traits = { workspace = true }
+thiserror = { workspace = true }
+serde = { workspace = true }
+
+[dev-dependencies]
+criterion = { workspace = true }
+rand = { workspace = true }
+
+[[bench]]
+name = "signature_bench"
+harness = false
